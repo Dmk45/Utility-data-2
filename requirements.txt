@@ -1,0 +1,6 @@
+python-dotenv
+playwright
+google-genai
+pymongo
+requests
+pdfplumber
